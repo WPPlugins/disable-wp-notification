@@ -224,7 +224,7 @@ class Disable_Wp_Notification_Admin {
 				) {
 					?> 
 					<style type="text/css">
-						body.wp-admin .notice:not(.updated),
+						body.wp-admin:not(.theme-editor-php) .notice:not(.updated),
 						body.wp-admin .update-nag,
 						body.wp-admin #adminmenu .awaiting-mod, 
 						#adminmenu .update-plugins,

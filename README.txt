@@ -5,11 +5,11 @@ Donate link: https://sourabhagrawal.com/
 Tags: remove unwanted notification, disable dashboard notifications, disable plugin update, disable admin notices, disable theme update, , remove notices, disable warnings, disable wordpress plugin update, disable wordpress theme update, disable update nags, disable nags
 Requires at least: 3.0.1
 Tested up to: 5.4.1
-Stable tag: 1.0.3
+Stable tag: 2.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Best plugin to manage all the notifications in just one click. Including the theme and plugin updates notifications.
+Best wordpress plugin to remove all the admin panel notifications in just one click. Including the theme and plugin update notification.
 
 == Description ==
 
@@ -69,6 +69,9 @@ Or, you can drop me a quick email on contact@sourabhagrawal.com as well.
 3. All these plugin update notices will be removed.
 
 == Changelog ==
+= 2.0 =
+* The stable version
+* Fixed conflict with default wp theme editor
 
 = 1.0.3 =
 * Improve the security
@@ -85,6 +88,10 @@ Or, you can drop me a quick email on contact@sourabhagrawal.com as well.
 
 
 == Upgrade Notice ==
+
+= 2.0 (June 6, 2020)=
+* The stable version
+* Fixed conflict with default wp theme editor
 
 = 1.0.3 (20 May 2020) =
 * Improve the security
