@@ -4,8 +4,8 @@ Plugin Name: Disable WP Notification
 Donate link: https://sourabhagrawal.com/
 Tags: remove unwanted notification, disable dashboard notifications, disable plugin update, disable admin notices, disable theme update, , remove notices, disable warnings, disable wordpress plugin update, disable wordpress theme update, disable update nags, disable nags
 Requires at least: 3.0.1
-Tested up to: 5.4.1
-Stable tag: 2.0
+Tested up to: 5.5.3
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,7 +36,7 @@ I know sometimes it is require to get the notifications, so considering this, Ou
 1. Go to Dashboard > Plugins > Add New > Search > Disable WP Notification
 1. Activate the plugin through the "Plugins" menu in WordPress.
 1. Go to Dashboard > Disable Notices > Select the options as you required.
-1. Recommanded option "Disable Notifications for all users except admin"
+1. Recommended option "Disable Notifications for all users except admin"
 
 Manual Mathod:
 
@@ -45,7 +45,7 @@ Manual Mathod:
 1. Upload the zip file.
 1. Activate the plugin through the "Plugins" menu in WordPress.
 1. Go to Dashboard > Disable Notices > Select the options as you required.
-1. Recommanded option "Disable Notifications for all users except admin"
+1. Recommended option "Disable Notifications for all users except admin"
 
 == Frequently Asked Questions ==
 
@@ -69,6 +69,9 @@ Or, you can drop me a quick email on contact@sourabhagrawal.com as well.
 3. All these plugin update notices will be removed.
 
 == Changelog ==
+= 2.0.1
+* Compatible up to WordPress 5.5.3
+
 = 2.0 =
 * The stable version
 * Fixed conflict with default wp theme editor
@@ -88,6 +91,9 @@ Or, you can drop me a quick email on contact@sourabhagrawal.com as well.
 
 
 == Upgrade Notice ==
+
+= 2.0.1
+* Compatible up to WordPress 5.5.3
 
 = 2.0 (June 6, 2020)=
 * The stable version
