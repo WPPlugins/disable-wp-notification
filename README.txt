@@ -4,8 +4,8 @@ Plugin Name: Disable WP Notification
 Donate link: https://sourabhagrawal.com/
 Tags: remove unwanted notification, disable dashboard notifications, disable plugin update, disable admin notices, disable theme update, , remove notices, disable warnings, disable wordpress plugin update, disable wordpress theme update, disable update nags, disable nags
 Requires at least: 3.0.1
-Tested up to: 5.6.1
-Stable tag: 2.1.1
+Tested up to: 6.0
+Stable tag: 3.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,6 +69,9 @@ Or, you can drop me a quick email on contact@sourabhagrawal.com as well.
 3. All these plugin update notices will be removed.
 
 == Changelog ==
+= 3.0
+* Compatible up to WordPress 6.0
+
 = 2.0.1
 * Compatible up to WordPress 5.6.1
 
@@ -94,6 +97,9 @@ Or, you can drop me a quick email on contact@sourabhagrawal.com as well.
 
 
 == Upgrade Notice ==
+
+= 3.0
+* Compatible up to WordPress 6.0
 
 = 2.0.1
 * Compatible up to WordPress 5.6.1
