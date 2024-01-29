@@ -183,124 +183,138 @@ class Disable_Wp_Notification_Admin {
 		<div class="event-handler" aria-controls="area-3"> <?php echo __('Buy a coffee for developer', 'disable-wp-notification');?> </div>
 		<div class="handled-section" id="area-2">
 		<div class="description">
-		<div id="smart-button-container">
-		<div style="text-align: center"><label for="description">Comment </label><input type="text" name="descriptionInput" id="description" maxlength="127" value=""></div>
-		<p id="descriptionError" style="visibility: hidden; color:red; text-align: center;">Please enter a description</p>
-		<div style="text-align: center"><label for="amount">Donate Amount </label><input name="amountInput" type="number" id="amount" value="" ><span> USD</span></div>
-		<p id="priceLabelError" style="visibility: hidden; color:red; text-align: center;">Please enter a price</p>
-		<div id="invoiceidDiv" style="text-align: center; display: none;"><label for="invoiceid"> </label><input name="invoiceid" maxlength="127" type="text" id="invoiceid" value="" ></div>
-		<p id="invoiceidError" style="visibility: hidden; color:red; text-align: center;">Please enter an Invoice ID</p>
-		<div style="text-align: center;margin-top: 0.625rem;width: 250px;margin-left: auto;margin-right: auto; margin-bottom: 20px;" id="paypal-button-container"></div>
-		</div>
-		<script src="https://www.paypal.com/sdk/js?client-id=sb&enable-funding=venmo&currency=USD" data-sdk-integration-source="button-factory"></script>
-		<script>
-		function initPayPalButton() {
-			var description = document.querySelector('#smart-button-container #description');
-			var amount = document.querySelector('#smart-button-container #amount');
-			var descriptionError = document.querySelector('#smart-button-container #descriptionError');
-			var priceError = document.querySelector('#smart-button-container #priceLabelError');
-			var invoiceid = document.querySelector('#smart-button-container #invoiceid');
-			var invoiceidError = document.querySelector('#smart-button-container #invoiceidError');
-			var invoiceidDiv = document.querySelector('#smart-button-container #invoiceidDiv');
+			<p>If you find this plugin valuable and would like to support its further development, you can show your appreciation by buying us a coffee through a voluntary monetary contribution. Your support will help us continue improving and growing the plugin. Additionally, we would greatly appreciate it if you could take a moment to leave a review or rating for the plugin, as it helps us reach more users and gather feedback for further enhancements. However, please note that both the contribution and review/rating are completely optional and not mandatory.</p> <p><b>Thank you for considering it!</b></p>
 			
-			var elArr = [description, amount];
-			
-			if (invoiceidDiv.firstChild.innerHTML.length > 1) {
-				invoiceidDiv.style.display = "block";
-			}
-			
-			var purchase_units = [];
-			purchase_units[0] = {};
-			purchase_units[0].amount = {};
-			
-			function validate(event) {
-				return event.value.length > 0;
-			}
-			
-			paypal.Buttons({
-				style: {
-					color: 'gold',
-					shape: 'pill',
-					label: 'pay',
-					layout: 'horizontal',
-					tagline: true
-				},
-				
-				onInit: function (data, actions) {
-					actions.disable();
+			<div class="rating-review">
+				<h6>Write us a review</h6>
+				<a href="https://wordpress.org/support/plugin/disable-wp-notification/reviews/#new-post" target="_new"><img src="<?php echo plugin_dir_url( __DIR__ ).'admin/img/rating-review.jpg';?>" alt="Review us"/></a>
+			</div>
+			<div class="phone-pe-wrapper">
+				<h6>Pay With UPI</h6>
+				<img src="<?php echo plugin_dir_url( __DIR__ ).'admin/img/phonepe.jpeg';?>" alt="Phone Pe">
+			</div>
+			<div class="paypal-wrapper">
+			<h6>Pay With PayPal</h6>
+				<div id="smart-button-container">
+				<div style="text-align: center"><label for="description">Comment </label><input type="text" name="descriptionInput" id="description" maxlength="127" value=""></div>
+				<p id="descriptionError" style="visibility: hidden; color:red; text-align: center;">Please enter a description</p>
+				<div style="text-align: center"><label for="amount">Donate Amount </label><input name="amountInput" type="number" id="amount" value="" ><span> USD</span></div>
+				<p id="priceLabelError" style="visibility: hidden; color:red; text-align: center;">Please enter a price</p>
+				<div id="invoiceidDiv" style="text-align: center; display: none;"><label for="invoiceid"> </label><input name="invoiceid" maxlength="127" type="text" id="invoiceid" value="" ></div>
+				<p id="invoiceidError" style="visibility: hidden; color:red; text-align: center;">Please enter an Invoice ID</p>
+				<div style="text-align: center;margin-top: 0.625rem;width: 250px;margin-left: auto;margin-right: auto; margin-bottom: 20px;" id="paypal-button-container"></div>
+				</div>
+				<script src="https://www.paypal.com/sdk/js?client-id=sb&enable-funding=venmo&currency=USD" data-sdk-integration-source="button-factory"></script>
+				<script>
+				function initPayPalButton() {
+					var description = document.querySelector('#smart-button-container #description');
+					var amount = document.querySelector('#smart-button-container #amount');
+					var descriptionError = document.querySelector('#smart-button-container #descriptionError');
+					var priceError = document.querySelector('#smart-button-container #priceLabelError');
+					var invoiceid = document.querySelector('#smart-button-container #invoiceid');
+					var invoiceidError = document.querySelector('#smart-button-container #invoiceidError');
+					var invoiceidDiv = document.querySelector('#smart-button-container #invoiceidDiv');
 					
-					if(invoiceidDiv.style.display === "block") {
-						elArr.push(invoiceid);
+					var elArr = [description, amount];
+					
+					if (invoiceidDiv.firstChild.innerHTML.length > 1) {
+						invoiceidDiv.style.display = "block";
 					}
 					
-					elArr.forEach(function (item) {
-						item.addEventListener('keyup', function (event) {
-							var result = elArr.every(validate);
-							if (result) {
-								actions.enable();
-							} else {
-								actions.disable();
+					var purchase_units = [];
+					purchase_units[0] = {};
+					purchase_units[0].amount = {};
+					
+					function validate(event) {
+						return event.value.length > 0;
+					}
+					
+					paypal.Buttons({
+						style: {
+							color: 'gold',
+							shape: 'pill',
+							label: 'pay',
+							layout: 'horizontal',
+							tagline: true
+						},
+						
+						onInit: function (data, actions) {
+							actions.disable();
+							
+							if(invoiceidDiv.style.display === "block") {
+								elArr.push(invoiceid);
 							}
-						});
-					});
-				},
-				
-				onClick: function () {
-					if (description.value.length < 1) {
-						descriptionError.style.visibility = "visible";
-					} else {
-						descriptionError.style.visibility = "hidden";
-					}
-					
-					if (amount.value.length < 1) {
-						priceError.style.visibility = "visible";
-					} else {
-						priceError.style.visibility = "hidden";
-					}
-					
-					if (invoiceid.value.length < 1 && invoiceidDiv.style.display === "block") {
-						invoiceidError.style.visibility = "visible";
-					} else {
-						invoiceidError.style.visibility = "hidden";
-					}
-					
-					purchase_units[0].description = description.value;
-					purchase_units[0].amount.value = amount.value;
-					
-					if(invoiceid.value !== '') {
-						purchase_units[0].invoice_id = invoiceid.value;
-					}
-				},
-				
-				createOrder: function (data, actions) {
-					return actions.order.create({
-						purchase_units: purchase_units,
-					});
-				},
-				
-				onApprove: function (data, actions) {
-					return actions.order.capture().then(function (orderData) {
+							
+							elArr.forEach(function (item) {
+								item.addEventListener('keyup', function (event) {
+									var result = elArr.every(validate);
+									if (result) {
+										actions.enable();
+									} else {
+										actions.disable();
+									}
+								});
+							});
+						},
 						
-						// Full available details
-						console.log('Capture result', orderData, JSON.stringify(orderData, null, 2));
+						onClick: function () {
+							if (description.value.length < 1) {
+								descriptionError.style.visibility = "visible";
+							} else {
+								descriptionError.style.visibility = "hidden";
+							}
+							
+							if (amount.value.length < 1) {
+								priceError.style.visibility = "visible";
+							} else {
+								priceError.style.visibility = "hidden";
+							}
+							
+							if (invoiceid.value.length < 1 && invoiceidDiv.style.display === "block") {
+								invoiceidError.style.visibility = "visible";
+							} else {
+								invoiceidError.style.visibility = "hidden";
+							}
+							
+							purchase_units[0].description = description.value;
+							purchase_units[0].amount.value = amount.value;
+							
+							if(invoiceid.value !== '') {
+								purchase_units[0].invoice_id = invoiceid.value;
+							}
+						},
 						
-						// Show a success message within this page, e.g.
-						const element = document.getElementById('paypal-button-container');
-						element.innerHTML = '';
-						element.innerHTML = '<h3>Thank you for your payment!</h3>';
+						createOrder: function (data, actions) {
+							return actions.order.create({
+								purchase_units: purchase_units,
+							});
+						},
 						
-						// Or go to another URL:  actions.redirect('thank_you.html');
+						onApprove: function (data, actions) {
+							return actions.order.capture().then(function (orderData) {
+								
+								// Full available details
+								console.log('Capture result', orderData, JSON.stringify(orderData, null, 2));
+								
+								// Show a success message within this page, e.g.
+								const element = document.getElementById('paypal-button-container');
+								element.innerHTML = '';
+								element.innerHTML = '<h3>Thank you for your payment!</h3>';
+								
+								// Or go to another URL:  actions.redirect('thank_you.html');
+								
+							});
+						},
 						
-					});
-				},
-				
-				onError: function (err) {
-					console.log(err);
+						onError: function (err) {
+							console.log(err);
+						}
+					}).render('#paypal-button-container');
 				}
-			}).render('#paypal-button-container');
-		}
-		initPayPalButton();
-		</script>
+				initPayPalButton();
+				</script>
+			</div>
+
 		</div>
 		</div>
 		</div>
